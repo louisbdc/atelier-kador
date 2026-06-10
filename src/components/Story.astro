@@ -1,0 +1,16 @@
+---
+import { storyLines } from '../data/content'
+---
+
+<section class="story" id="histoire">
+  <div class="story-stage">
+    <div class="story-aura" aria-hidden="true"></div>
+    <div class="story-mark" aria-hidden="true">✦</div>
+    <div class="story-lines">
+      {storyLines.map((line) => (
+        <div class="story-line"><p set:html={line} /></div>
+      ))}
+    </div>
+    <div class="story-cue" aria-hidden="true"></div>
+  </div>
+</section>

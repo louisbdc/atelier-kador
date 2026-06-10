@@ -1,0 +1,52 @@
+---
+import { site } from '../data/site'
+
+const nav = [
+  { href: '#services', label: 'Les services' },
+  { href: '#showroom', label: 'Rendez-vous diamants' },
+  { href: '#histoire', label: 'L’atelier' },
+  { href: '#guides', label: 'Nos guides' },
+  { href: '#contact', label: 'Nous contacter' },
+]
+---
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="fbrand">
+        <div class="display">Atelier<br />KADOR</div>
+        <small>Joailliers & Diamantaires · Strasbourg</small>
+      </div>
+      <div>
+        <h4>Maison</h4>
+        <p>{site.address.street}<br />{site.address.city}</p>
+        <p style="margin-top:1.2em">
+          <a href={`mailto:${site.email}`}>{site.email}</a><br />
+          <a href={site.phoneHref}>{site.phone}</a>
+        </p>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Boutique<br />{site.hours.boutique[0]}<br />{site.hours.boutique[1]}</p>
+        <p style="margin-top:1.2em">Showroom<br />{site.hours.showroom}</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          {nav.map((item) => (
+            <li><a href={item.href}>{item.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 · Atelier KADOR</span>
+      <div class="socials">
+        {site.socials.map((social) => (
+          <a href={social.href} aria-label={social.label}>{social.short}</a>
+        ))}
+      </div>
+      <span>Mentions légales</span>
+    </div>
+  </div>
+</footer>

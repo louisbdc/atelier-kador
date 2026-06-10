@@ -1,0 +1,23 @@
+---
+import { guides } from '../data/content'
+---
+
+<section class="sect-pad" id="guides" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="guides-grid">
+      {guides.map((guide) => (
+        <a class="guide reveal" href="#">
+          <div class="gm"><img src={guide.img} alt="" loading="lazy" /></div>
+          <span class="gk">{guide.kicker}</span>
+          <h3>{guide.title}</h3>
+        </a>
+      ))}
+    </div>
+    <div
+      class="reveal"
+      style="display:flex;justify-content:center;margin-top:clamp(44px,5vw,76px)"
+    >
+      <a class="txtlink" href="#">Voir tous nos guides <span>→</span></a>
+    </div>
+  </div>
+</section>

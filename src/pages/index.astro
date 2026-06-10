@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Nav from '../components/Nav.tsx'
+import Hero from '../components/Hero.astro'
+import Facts from '../components/Facts.astro'
+import Engagements from '../components/Engagements.astro'
+import Showroom from '../components/Showroom.astro'
+import SurMesure from '../components/SurMesure.astro'
+import Steps from '../components/Steps.astro'
+import Story from '../components/Story.astro'
+import ServicesIndex from '../components/ServicesIndex.tsx'
+import Testimonial from '../components/Testimonial.tsx'
+import Guides from '../components/Guides.astro'
+import Invite from '../components/Invite.astro'
+import Footer from '../components/Footer.astro'
+import ScrollMotion from '../components/ScrollMotion.tsx'
+
+const title = 'Atelier KADOR · Joailliers & Diamantaires · Strasbourg'
+const description =
+  'Atelier KADOR. Joailliers, diamantaires et sertisseurs à Strasbourg. Création sur-mesure, bagues de fiançailles, showroom diamants, transformation, réparation et gravure.'
+---
+
+<BaseLayout title={title} description={description}>
+  <Nav client:load />
+
+  <main id="top">
+    <Hero />
+    <Facts />
+    <Engagements />
+    <Showroom />
+    <SurMesure />
+    <Steps />
+    <Story />
+
+    <section class="sect-pad" id="services" style="background:var(--bg)">
+      <div class="wrap">
+        <ServicesIndex client:load />
+      </div>
+    </section>
+
+    <section class="avis sect-pad" id="avis">
+      <div class="wrap-tight">
+        <Testimonial client:load />
+      </div>
+    </section>
+
+    <Guides />
+    <Invite />
+  </main>
+
+  <Footer />
+
+  <ScrollMotion client:load />
+</BaseLayout>

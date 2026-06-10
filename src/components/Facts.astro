@@ -1,0 +1,11 @@
+---
+import { facts } from '../data/content'
+---
+
+<div class="facts">
+  <div class="wrap facts-row">
+    {facts.map((fact) => (
+      <span>{fact.label} <b>{fact.emphasis}</b></span>
+    ))}
+  </div>
+</div>

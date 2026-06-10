@@ -1,0 +1,20 @@
+---
+import { site } from '../data/site'
+---
+
+<section class="invite sect-pad" id="contact-cta">
+  <div class="wrap invite-grid">
+    <p class="display invite-title reveal">Poussez la porte<br />de <em>l'atelier.</em></p>
+    <div class="invite-info reveal">
+      <p class="invite-addr">{site.address.street}<br />{site.address.city}</p>
+      <p class="invite-hours">
+        Boutique · lundi – jeudi, 12h30 – 19h · vendredi, 9h – 14h<br />
+        Showroom diamants · sur rendez-vous
+      </p>
+      <div class="invite-actions">
+        <a class="btn solid" href="#contact">Prendre rendez-vous <span class="arr">→</span></a>
+        <a class="txtlink" href={site.phoneHref}>{site.phone}</a>
+      </div>
+    </div>
+  </div>
+</section>

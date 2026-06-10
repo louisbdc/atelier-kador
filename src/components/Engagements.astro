@@ -1,0 +1,31 @@
+---
+import { engagements } from '../data/content'
+---
+
+<section class="sect-pad" id="pourquoi">
+  <div class="wrap">
+    <div class="engagements">
+      <aside class="eng-aside reveal">
+        <p class="display">De la première<br />esquisse au<br /><em>sourire final.</em></p>
+        <p class="eng-aside-sub">
+          Diamantaires et artisans, nous contrôlons chaque étape, du choix des
+          pierres à la dernière finition. Sans intermédiaire.
+        </p>
+        <div class="eng-aside-cta">
+          <a class="btn" href="#sur-mesure">Concevoir un bijou <span class="arr">→</span></a>
+        </div>
+      </aside>
+      <div class="eng-list">
+        {engagements.map((engagement) => (
+          <article class="eng-row reveal">
+            <img class="eng-ico" src={engagement.icon} alt="" loading="lazy" />
+            <div class="eng-body">
+              <h3>{engagement.title}</h3>
+              <p>{engagement.text}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,36 @@
+---
+import { surMesureQa } from '../data/content'
+---
+
+<section class="surmesure sect-pad" id="sur-mesure">
+  <div class="wrap">
+    <div class="feature rev">
+      <div class="feature-body">
+        <p class="lede reveal">
+          Pour sublimer vos idées, nous façonnons des pièces uniques grâce à notre
+          savoir-faire artisanal, fidèles à votre style, à votre histoire et à vos
+          envies.
+        </p>
+        <div class="qa reveal">
+          {surMesureQa.map((item) => (
+            <details open={item.open}>
+              <summary>{item.question}<span class="plus"></span></summary>
+              <div class="ans"><p>{item.answer}</p></div>
+            </details>
+          ))}
+        </div>
+        <div class="reveal" style="margin-top:2.4em">
+          <a class="btn solid" href="#contact">Concevoir un bijou unique <span class="arr">→</span></a>
+        </div>
+      </div>
+      <div class="feature-media reveal" data-parallax="0.08">
+        <img
+          src="https://www.atelier-kador.fr/wp-content/uploads/2025/05/atelier-kador-joailliers-et-diamantaires-strasbourg_accueil_img_8-782x1024.jpg"
+          alt="Création sur-mesure Atelier KADOR"
+          loading="lazy"
+        />
+        <span class="frameline"></span>
+      </div>
+    </div>
+  </div>
+</section>

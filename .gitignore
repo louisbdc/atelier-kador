@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# build output / generated (régénéré au déploiement, inutile dans le repo)
+dist/
+.astro/
+.output/
+.vercel/
+.netlify/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# caches
+.cache/
+.npm/
+.eslintcache
+
+# editors / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

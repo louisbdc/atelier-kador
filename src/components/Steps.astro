@@ -1,0 +1,29 @@
+---
+import { steps } from '../data/content'
+---
+
+<section class="steps" id="etapes">
+  <div class="steps-pin">
+    <div class="steps-track" id="stepsTrack">
+      <div class="steps-intro">
+        <span class="eyebrow">Le savoir-faire</span>
+        <h2 class="display">Les sept étapes<br />de fabrication</h2>
+        <p style="color:var(--ink-soft);max-width:34ch">
+          Chaque création naît d'un dialogue entre la main et la matière. Faites
+          défiler pour suivre le parcours de votre bijou.
+        </p>
+      </div>
+      {steps.map((step) => (
+        <div class="step-card">
+          <span class="snum">{step.ordinal}</span>
+          <h3>{step.title}</h3>
+          <p>{step.text}</p>
+        </div>
+      ))}
+      <div class="steps-intro" style="flex-basis:clamp(260px,28vw,380px)">
+        <h2 class="display" style="font-size:clamp(28px,3.4vw,48px)">Prêt à<br />commencer ?</h2>
+        <a class="btn" href="#contact">Prendre rendez-vous <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
